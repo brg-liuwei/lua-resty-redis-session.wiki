@@ -59,8 +59,6 @@ lua-resty-redis-session-module
                 local ok, err = s:set_domain("www.mysite.cn")
                 if not ok then
                     ngx.say("set domain err: ", err)
-
-                    ngx.say("set domain err: ", err)
                     return
                 end
 
@@ -86,7 +84,7 @@ lua-resty-redis-session-module
                 end
                 
                 ngx.say("<html><body>Session was started by <strong>",
-                    s.session.data.name or "Anonymous",
+                    s.session.data.username or "Anonymous",
                     "</strong>! <p>context: ",
                     s.session.data.ctx or "not context",
                     "</p><div><p><a href=/destroy>click here to destroy session",
