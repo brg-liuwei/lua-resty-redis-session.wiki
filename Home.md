@@ -5,7 +5,7 @@ lua-resty-redis-session-module
 ----
 春哥的**[openresty](http://openresty.org/)**可以用来快速开发非常高性能的**Restful API**服务，同理，openresty亦可用于构建Web服务
 。较之于API而言，Web服务需要考虑用户会话(session)的管理。目前openresty尚未发布官方的session管理模块，github上的[https://github.com/bungle/lua-resty-session](https://github.com/bungle/lua-resty-session)模块实现了会话管理，其实现是基于**SecuritySession**（
-谢谢[肖老师](https://github.com/xiaoq08)告诉我这个名词）协议，把会话信息全部存放在cookie中，当会话信息足够多时，这样做是比较耗>费带宽的。而实现会话管理的另一个方法就是把会话信息存放在服务端，在cookie中带上全局唯一的会话id。本模块就是根据这个思想，把session信息存放在redis中，把会话id存放在cookie中，根据session-id，去redis中查询session信息。
+谢谢[肖老师](https://github.com/xiaoq08)告诉我这个名词）协议，把会话信息全部存放在cookie中，当会话信息足够多时，这样做是比较耗费带宽的。而实现会话管理的另一个方法就是把会话信息存放在服务端，在cookie中带上全局唯一的会话id。本模块就是根据这个思想，把session信息存放在redis中，把会话id存放在cookie中，根据session-id，去redis中查询session信息。
 
 
 包依赖
